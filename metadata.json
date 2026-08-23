@@ -1,0 +1,6 @@
+{
+  "name": "FF Skin Tool",
+  "description": "Free Fire rare skin bundles, old & new bundles, weapon skins, emotes, and connect tool",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
